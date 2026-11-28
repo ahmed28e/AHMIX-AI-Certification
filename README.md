@@ -1,10 +1,11 @@
 # ⚡ AHMIX AI Professional Certification Standard
 ### شهادة احترافية ومعيار معتمد في استخدام وتطبيقات الذكاء الاصطناعي
 
+[![Live Portal](https://img.shields.io/badge/Live_Portal-GitHub_Pages-8B5CF6?style=for-the-badge&logo=github)](https://ahmed28e.github.io/AHMIX-AI-Certification/)
 [![GitHub Stars](https://img.shields.io/github/stars/ahmed28e/AHMIX-AI-Certification?style=for-the-badge&color=f59e0b)](https://github.com/ahmed28e/AHMIX-AI-Certification)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 [![Reference: AHMIX](https://img.shields.io/badge/Reference-AHMIX%20Ecosystem-6366f1.svg?style=for-the-badge)](https://github.com/ahmed28e/AHMIX)
-[![Verification: Active](https://img.shields.io/badge/Verification-SHA256%20Active-10b981.svg?style=for-the-badge)](#-التحقق-من-صحة-الشهادة)
+[![Verification: Interactive](https://img.shields.io/badge/Verification-Portal_Active-10b981.svg?style=for-the-badge)](https://ahmed28e.github.io/AHMIX-AI-Certification/#verify)
 
 ---
 
@@ -83,8 +84,11 @@ python -m http.server 3000
 
 ## 👤 المؤسس والمطور (Creator)
 
-- **المهندس أحمد عبد الفتاح** ([@ahmed28e](https://github.com/ahmed28e))
-- مهندس أنظمة وذكاء اصطناعي (AI & Systems Engineer)
+- **أحمد عبدالفتاح سليم (AHMIX)** — [@ahmed28e](https://github.com/ahmed28e)
+- طالب علوم الحاسب والذكاء الاصطناعي (BFCAI) | مطور برمجيات ومتخصص ذكاء اصطناعي توليدي
+- 🌐 **الموقع ومعرض الأعمال:** [ahmed28e.github.io/AHMIX](https://ahmed28e.github.io/AHMIX/)
+- 💼 **LinkedIn:** [Ahmed Abdel Fattah](https://www.linkedin.com/in/ahmed-abdel-fattah-8b5212442)
+- 📧 **البريد الإلكتروني:** `ahmedabdlfattah.ai@gmail.com`
 - المرجع الأساسي للمشروع: [AHMIX Platform Repository](https://github.com/ahmed28e/AHMIX)
 
 ---
